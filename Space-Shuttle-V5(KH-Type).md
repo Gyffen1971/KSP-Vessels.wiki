@@ -1,6 +1,8 @@
 Space Shuttle V5(KH-Type)
 5th Vessel in the Skycrane Industries, Inc line of Space Planes
 
+![](https://camo.githubusercontent.com/ddace6e69acd5dc9cb86b8efd18b31a5968d98ac/68747470733a2f2f692e696d6775722e636f6d2f584a785a6e55772e6a7067)
+
 Craft Details
 Class: Spaceplane
 Type: SPH
