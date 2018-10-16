@@ -2,7 +2,7 @@
 
 ***
 
-Here is the first one in our Series.
+# ![](https://i.imgur.com/I7zsszM.jpg)Here is the first one in our Series.
 
 Description
 This is Our First Satellite of the SCISA CommSat Line.
@@ -25,4 +25,3 @@ Burn Time: 29m 17.4s
 
 Cost: 7704.8Kb
 
-![CommSat #1](https://imgur.com/OFvziWA)
