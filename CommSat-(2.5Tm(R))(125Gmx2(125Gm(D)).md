@@ -16,3 +16,7 @@ Resources:
 MonoPropellent: 1,620u (6,480kg)
 UF4: 3,063u (20,522kg)
 ElectricCharge: 35Ec
+
+![](https://i.imgur.com/dDmXUzE.jpg)
+
+![](https://i.imgur.com/fGTbx8N.jpg)
