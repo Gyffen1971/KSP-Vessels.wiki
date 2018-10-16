@@ -24,4 +24,4 @@ RCS D/V: 546m/s (546m/s (Max))
 Burn Time: 29m 17.4s
 
 Cost: 7704.8Kb
-![](https://imgur.com/OFvziWA)
+![CommSat #1](https://imgur.com/OFvziWA)
