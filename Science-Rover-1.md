@@ -1,5 +1,7 @@
-<s> Currently in Testing Phase More Info to follow </s><cr>
-Vessel has completed Tests and in now uploaded to KerbalX.com
+<s> Currently in Testing Phase More Info to follow </s>
+
+<b> Vessel has completed Tests and in now uploaded to KerbalX.com </b>
+
 Here is the New Science Rover Mk1. Can be Manned or Unmanned.
 (MechJeb2 Included)
 
@@ -29,7 +31,7 @@ No. of Struts:  0
 Root Part:  Lynx.Cockpit
 Built in KSP:  1.5.1** <b> '**' Donates There are Mods Not Up-To-Date </b>
 Size:  3.31 x 2.9 x 9.27
-<b> Resources </b/
+<b> Resources </b>
 <i> Dark Science </i>
 <i> Electric Charge </i>
 <i> Liquid Fuel </i>
