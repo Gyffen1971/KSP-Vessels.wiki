@@ -1,4 +1,4 @@
-<s> Currently in Testing Phase More Info to follow </s>
+<s> Currently in Testing Phase More Info to follow </s><lf>
 Vessel has completed Tests and in now uploaded to KerbalX.com
 Here is the New Science Rover Mk1. Can be Manned or Unmanned.
 (MechJeb2 Included)
