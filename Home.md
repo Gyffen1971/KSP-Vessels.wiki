@@ -5,7 +5,7 @@ Our Current production lines are as follows;
 1. Communication Satellites
 2. Spaceplanes
 3. Rovers _**(Limited Production)**_
-4. Power Station _**(Limited Production)**_
+4. Power Station **(Limited Production)**
  a. Land
  b. Space
 5. Lifters _**(Limited Production)**_
