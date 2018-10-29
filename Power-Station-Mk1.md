@@ -9,6 +9,6 @@ Cost:  385,762 Kerbucks
 
 We no longer reproduce this Vessel/Satellite and currently have no plans at this time to bring here design out of the file cabinet. We might in the near future.
 
-https://i.imgur.com/ArxqeoQ.jpg
+![](https://i.imgur.com/ArxqeoQ.jpg)
 
-https://i.imgur.com/t9wKcZp.jpg
+![](https://i.imgur.com/t9wKcZp.jpg)
