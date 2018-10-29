@@ -1,8 +1,8 @@
-Description
+# This is an Updated Version of the Power Station MK1.
 
-This is an Updated Version of the Power Station MK1.
+***
 
-The Power Station Mk2 is now Equipped with;
+## The Power Station Mk2 is now Equipped with;
 1-Command Module for Kerbals
 2-Airlock(s)
 1-Transfer Port
