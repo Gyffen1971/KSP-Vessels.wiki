@@ -1,16 +1,23 @@
 # Welcome to the KSP-Vessels wiki!
 ## Here is our location for all of the Skycrane Industries, Inc. Vessels.
 
-Our Current production lines are as follows;
-1. Communication Satellites  
-2. Spaceplanes  
-3. Rovers _**(Limited Production)**_  
-4. Power Station **(Limited Production)**  
+***
+# **Our Current production lines are as follows**  
+***
+_**Full Production Line**_  
+1. Communication Satellites 
+***
+_**Limited Production Line**_  
+1. Rovers  
+2. Power Station  
 a. Land  
 b. Space  
-5. Lifters _**(Limited Production)**_  
-6. Bases **_(Very Limited Production)_**  
+3. Lifters  
+4. Spaceplanes (Temporarily Moved to this line)
+***
+**_Very Limited Production_**  
+1. Bases  
 a. Land  
 b. Space  
-7. Spce Station(s) **_(Very Limited Production)_**
+2. Space Station(s)
 
