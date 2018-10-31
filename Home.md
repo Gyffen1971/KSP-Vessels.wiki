@@ -19,5 +19,8 @@ b. Space
 1. Bases  
 a. Land  
 b. Space  
-2. Space Station(s)
-
+2. Space Station(s)  
+  
+**Any updates to Existing Craft will be notated on there wiki page with New Pictures. All craft files are archived locally on my system.**  
+# Legend  
+Kb = Kerbucks
