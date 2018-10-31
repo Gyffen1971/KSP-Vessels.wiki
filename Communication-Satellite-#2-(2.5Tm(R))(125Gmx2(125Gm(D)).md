@@ -1,4 +1,4 @@
-# Our 2nd Communication Satellite in or Communication Sattellite Series.  
+# Our 3rd Communication Satellite in or Communication Sattellite Series.  
 
 ***
 ## This Satellite comes equipped with  
