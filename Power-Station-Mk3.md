@@ -2,6 +2,33 @@
 This is an updated version of the Power Station MK2
 
 ***
-**Currently being Tested and will be uploaded and this page updated as soon testing is done.**
+This is an Updated Version of the Power Station MK2.  
 
 ***
+The Power Station Mk3 is now Equipped with  
+1-Command Module for Kerbals  
+1-Docking Port  
+4-Transfer Port  
+2-OctoSat Gargantuan Dish (125G Combinable)  
+2-OctoSat Gargantuan Relay Dish (125G Combinable)  
+Twin Graphene Blanket Radiators (32m Scale) on Cubic Octagonal Strut Mk IV(+100%)*  
+1-Nuclear Reactor (3.75m) (1.7Gw Theorical Max Output)  
+2-Microwave Transducer DT-MW-TD-32x (X, KA, W & D Microwave Bands)  
+4-SuperDraco Engine (RCS-Only)  
+8-RCS Blister(Omni Setup)  
+
+***
+V1.0 Initial Release (2018-10-31)  
+Download Link:  [Power-Station-Mk3](https://kerbalx.com/Gryffen1971/Power-Station-Mk3)  
+***
+The Power Station Mk3 can be manned or left unmanned.
+(MechJeb2 Included)
+
+'*' Donates that Item has been resized.
+
+CREATOR NOTES:
+During Refueling of Uf4 please change over 1 Microwave Transceiver or both to Solar Panel for continued Power Production of Station. Once finished return them to there previous state.
+
+***
+![Power Station Mk3 (KVV View)](https://i.imgur.com/tBrXBrp.jpg)  
+![Power Station Mk3 (SPH View using Hanger Extender)](https://i.imgur.com/HSLKyNw.jpg)
