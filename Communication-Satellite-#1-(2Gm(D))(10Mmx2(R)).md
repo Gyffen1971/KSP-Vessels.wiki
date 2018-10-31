@@ -2,7 +2,9 @@
 
 ***
 ## Description  
-**This is Our First Satellite of the SCISA Communication Satellite Line.**  
+**This is Our 2nd Satellite of the SCISA Communication Satellite Line.**  
+
+***
 She carries 3 Antennas.  
 1-2Gm Direct Link Range for your long range Communication Needs.  
 2-10Mm Relay Link Range for your Relay usage of between other Satellites.  
