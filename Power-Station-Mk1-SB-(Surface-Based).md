@@ -14,6 +14,9 @@ We no longer reproduce this Vessel/Satellite and currently have no plans at this
 Download Page:  [Power Station Mk1](https://kerbalx.com/Gryffen1971/Power-Station-Mk1)  
 
 ***
+**# Notes**  
+V1.0 - Initial Release 2015-06-01
+***
 ![](https://i.imgur.com/ArxqeoQ.jpg)
 
 ![](https://i.imgur.com/t9wKcZp.jpg)
